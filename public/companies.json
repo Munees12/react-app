@@ -1,0 +1,12 @@
+[
+  {"id":"1","name":"AstraTech","industry":"Tech","location":"Bengaluru, India","status":"Active","employees":1200},
+  {"id":"2","name":"GreenFields","industry":"Agriculture","location":"Chennai, India","status":"Active","employees":250},
+  {"id":"3","name":"FinCore","industry":"Finance","location":"Mumbai, India","status":"Inactive","employees":540},
+  {"id":"4","name":"HealthWave","industry":"Healthcare","location":"Hyderabad, India","status":"Active","employees":310},
+  {"id":"5","name":"RetailHub","industry":"Retail","location":"Delhi, India","status":"Active","employees":800},
+  {"id":"6","name":"CloudBase","industry":"Tech","location":"Pune, India","status":"Active","employees":420},
+  {"id":"7","name":"EduSmart","industry":"Education","location":"Coimbatore, India","status":"Inactive","employees":95},
+  {"id":"8","name":"AgileWorks","industry":"Consulting","location":"Bengaluru, India","status":"Active","employees":210},
+  {"id":"9","name":"Solaris","industry":"Energy","location":"Jaipur, India","status":"Active","employees":130},
+  {"id":"10","name":"Oceanic","industry":"Logistics","location":"Visakhapatnam, India","status":"Active","employees":67}
+]
